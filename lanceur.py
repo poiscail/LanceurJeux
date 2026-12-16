@@ -186,7 +186,7 @@ def load_cover(g):
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("Lanceur de jeux")
+        self.title("Arcade")
         try:
             self.iconbitmap(os.path.join(getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__))), "icone.ico"))
         except tk.TclError:

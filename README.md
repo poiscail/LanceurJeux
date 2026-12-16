@@ -1,4 +1,6 @@
-# LanceurJeux
+<img src="logo.png" alt="" width="96">
+
+# Arcade
 
 Lanceur de jeux unifié pour Windows : détecte les jeux Steam et Epic Games, accepte des jeux ajoutés à la main (.exe, émulateurs…), les affiche avec leur jaquette dans une interface sombre et enregistre le temps de jeu de chacun.
 
